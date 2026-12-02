@@ -13,6 +13,8 @@ Set the feature status in specs/INDEX.md to `in-progress`. Create specs/$ARGUMEN
 Loop until all tasks are done:
 1. Select all tasks with status `todo` whose dependencies are `done`.
 2. Delegate each selected task to the `implementer` subagent (slug + task ID). Tasks with no overlapping owned files may run in parallel.
+   Parallel tasks still share the work tree, test database, test shop, containers and scratchpad. Tell each parallel task in its brief: keep scratch files in a subfolder named after its task ID; run its tests by file path, not by suite name; do not change shared seed data outside its own test setup and teardown.
+   If two selected tasks both need integration or browser runs against the same database or shop, run them one after another instead of in parallel.
 3. When an implementer returns, delegate the same task to the `reviewer` subagent.
 4. If the reviewer returns CHANGES_REQUESTED, pass the findings back to the implementer. After 2 failed rounds, stop and escalate to the user.
    Log every [LEARNING] finding, every second review round, and every implementer surprise in learnings-log.md.
