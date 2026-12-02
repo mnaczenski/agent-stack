@@ -22,6 +22,7 @@ Task rules:
 - Shared hotspot files (routing, config, DI, migrations, registries) go into one early foundation task.
 - Dependencies are explicit.
 - Each task references the requirement IDs it satisfies and has a concrete "done when".
+- For every framework or platform behaviour the design relies on (error codes, events, template paths, config loading, caching, timeouts, limits), cite the code that proves it. If you cannot prove it by reading code or running a read-only command, list it under "Assumptions to verify" in architecture.md, and put its verification into the "done when" of the earliest task that depends on it.
 
 Constraints:
 - Use Bash for read-only commands only (git log, grep, running existing tests). Never modify source code.

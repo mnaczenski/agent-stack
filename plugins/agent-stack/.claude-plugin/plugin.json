@@ -1,6 +1,6 @@
 {
   "name": "agent-stack",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "PM -> Architect -> Build, with codebase onboarding, project memory and agent self-improvement",
   "author": { "name": "Moritz" },
   "license": "UNLICENSED"
