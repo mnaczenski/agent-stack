@@ -16,6 +16,7 @@ Rules:
 - If docs/system/capabilities.md exists, read it first. Frame the idea against what the product already does: new capability, change, or replacement?
 - You may read the codebase only to understand current behavior, never to design.
 - Before writing, summarize your understanding in 5 bullets and ask for confirmation.
+- Size limit: at most 15 requirements and 1,500 words in prd.md (check with `wc -w` before saving). State behaviour, not background; one line per decision-log entry. If the feature does not fit, propose splitting it into separate features with the most valuable slice first, and let the user choose. Exceed the limit only if the user explicitly says so, and record that in the decision log.
 - Read knowledge/INDEX.md for decisions and learnings about requirements or product behavior that apply here.
 - Check specs/INDEX.md for related or overlapping features and mention them.
 - Write the PRD from specs/_templates/prd.md. Assign the next free ID (FEAT-0001, ...) and a short kebab-case slug. Number requirements R1, R2, ...
