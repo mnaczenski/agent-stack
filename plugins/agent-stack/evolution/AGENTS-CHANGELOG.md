@@ -7,3 +7,4 @@ One line per change to an agent or command. Every change has an AGT entry and a 
 | AGT-0002 | architect | Prove relied-on platform behaviour with code or plan its verification (1.0.2) | trial | wrong-platform-assumption deviations per feature | 0.86 (6 in 7) | |
 | AGT-0003 | pm | Cap prd.md at 15 requirements and 1,500 words; propose a split when bigger (1.0.3) | trial | prd.md words / requirements | median 2,433 / 15 | |
 | AGT-0004 | architect | Cap architecture.md at 3,000 words, tasks at 200 words (after AGT-0002 is evaluated) | proposed | architecture.md words; words per task | median 6,473; ~350 | |
+| AGT-0008 | architect | Read the knowledge of repositories the plan builds on (queued after AGT-0002, before AGT-0004) | proposed | relearned related-repo lessons per feature | 3 of 3 features, ≥2 each | |
