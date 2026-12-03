@@ -11,6 +11,7 @@ Compare the drafts in specs/$ARGUMENTS/.drafts/ with the approved architecture.m
 Set the feature status in specs/INDEX.md to `in-progress`. Create specs/$ARGUMENTS/learnings-log.md from specs/_templates/learnings-log.md.
 
 Loop until all tasks are done:
+If every remaining task waits on a step only the owner can do (publishing, registrations, settings in external services), leave the loop. Write a "Waiting for owner" list in metrics.md under Outcome: each owner step, the task that verifies it afterwards, and the command to resume (`/build $ARGUMENTS`). Show the user the same list, then continue with the closing steps below and report the acceptance criteria that depend on those steps as partially met.
 1. Select all tasks with status `todo` whose dependencies are `done`.
 2. Delegate each selected task to the `implementer` subagent (slug + task ID). Tasks with no overlapping owned files may run in parallel.
    Parallel tasks still share the work tree, test database, test shop, containers and scratchpad. Tell each parallel task in its brief: keep scratch files in a subfolder named after its task ID; run its tests by file path, not by suite name; do not change shared seed data outside its own test setup and teardown.
@@ -29,4 +30,4 @@ Delegate to the `tech-writer` subagent with the slug and that acceptance-criteri
 Log in-code user-facing string findings in learnings-log.md. Record the result in metrics.md under Outcome.
 Update docs/system/ for the modules that changed and add the new capability to capabilities.md.
 Fill in the Outcome section of metrics.md.
-Set the feature status in specs/INDEX.md to `done`. Then tell the user to run /retro $ARGUMENTS. Do not write to knowledge/ yourself.
+Set the feature status in specs/INDEX.md to `done`, or leave it `in-progress` if a "Waiting for owner" list is open and name the open steps in the Outcome column. Then tell the user to run /retro $ARGUMENTS. Do not write to knowledge/ yourself.
