@@ -9,4 +9,5 @@ One line per change to an agent or command. Every change has an AGT entry and a 
 | AGT-0004 | architect | Cap architecture.md at 3,000 words, tasks at 200 words (after AGT-0002 is evaluated) | proposed | architecture.md words; words per task | median 6,473; ~350 | |
 | AGT-0005 | orchestrator | /build: leave the loop when only owner steps remain, write a "Waiting for owner" list, close out with those ACs partially met (1.1.1) | trial | features with closing missing at /retro (per feature with owner steps) | 3 of 3 | |
 | AGT-0006 | reviewer | Compare the test run with the CI workflow; each relevant difference is a finding (1.1.2) | trial | CI failure causes in approved tasks per feature | ~9 in 4 CI-heavy features | |
+| AGT-0007 | implementer | Every behaviour or coverage claim carries evidence or is marked unverified (1.1.3) | trial | review findings on unbacked claims per feature | 11 in 5 (≈1.2 over 9) | |
 | AGT-0008 | architect | Read the knowledge of repositories the plan builds on (queued after AGT-0002, before AGT-0004) | proposed | relearned related-repo lessons per feature | 3 of 3 features, ≥2 each | |
