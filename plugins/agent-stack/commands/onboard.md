@@ -20,6 +20,7 @@ Phase 3: Synthesize (you)
 - Write docs/system/capabilities.md from docs/system/_templates/capabilities.md: what the product does today, from a user's perspective.
 - Seed knowledge/ with `status: proposed` decisions for architectural choices clearly visible in the code (framework, data access, eventing, extension model). Ask the user to confirm them.
 - Draft CLAUDE.md (or propose changes if one exists): build, test, lint and run commands you verified actually work, plus conventions observed in the code.
+  Include a "User docs" section for the tech-writer: where user documentation and its images live and which languages. If CLAUDE.md does not yet say how to start a local or test instance of the app and drive it in a browser, add that too: reviewers and the tech-writer share it (ask the user; never write credentials). Mark unknowns as open.
 
 Rules:
 - Mark every statement as `[verified]` (seen in code, tests or by running a command) or `[inferred]` (your interpretation).

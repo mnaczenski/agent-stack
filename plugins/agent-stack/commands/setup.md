@@ -197,6 +197,7 @@ Written during the flow. Read by /retro and /evolve.
 - Acceptance criteria met first time:
 - Acceptance criteria needing rework:
 - Total escalations to user:
+- User docs (updated / not needed / decision needed, files, screenshots taken / placeholders):
 - agent-stack plugin version:
 ````
 

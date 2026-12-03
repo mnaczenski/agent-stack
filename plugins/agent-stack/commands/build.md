@@ -22,6 +22,11 @@ Loop until all tasks are done:
 5. If APPROVED, set the task status to `done` in tasks.md and commit: "$ARGUMENTS T<n>: <title>".
 
 When finished, run the full test suite and report to the user, mapped to each PRD acceptance criterion: met, partially met, not met.
+Delegate to the `tech-writer` subagent with the slug and that acceptance-criteria report. Leave the test instance (shop, containers) running until it returns: it takes screenshots on the same instance the reviewers used.
+- DOCS_UPDATED: commit the documentation changes: "$ARGUMENTS docs: user documentation". Show the user the files changed, screenshots taken, placeholders left, and any unverified statements.
+- NEEDS_DECISION: show the user the proposal and ask. Once decided, delegate again with the decision.
+- NO_USER_DOCS_NEEDED: tell the user the reason.
+Log in-code user-facing string findings in learnings-log.md. Record the result in metrics.md under Outcome.
 Update docs/system/ for the modules that changed and add the new capability to capabilities.md.
 Fill in the Outcome section of metrics.md.
 Set the feature status in specs/INDEX.md to `done`. Then tell the user to run /retro $ARGUMENTS. Do not write to knowledge/ yourself.

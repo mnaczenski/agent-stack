@@ -1,6 +1,6 @@
 # agent-stack
 
-Spec-driven agent workflow for Claude Code: PM -> Architect -> Build, with codebase onboarding, project memory and agent self-improvement.
+Spec-driven agent workflow for Claude Code: PM -> Architect -> Build -> Docs, with codebase onboarding, project memory and agent self-improvement.
 
 ## What lives where
 | Layer | What | Where |
@@ -27,7 +27,7 @@ For a team: add the marketplace to the project's `.claude/settings.json` so ever
 1. `/onboard`  Existing codebases. System map, capabilities, CLAUDE.md draft
 2. `/pm <idea>`  Interview, PRD. Gate: you approve
 3. `/plan <slug>`  Architecture and tasks. Gate: you approve
-4. `/build <slug>`  Implement, review, commit per task, record metrics
+4. `/build <slug>`  Implement, review, commit per task, record metrics, then the tech-writer updates user documentation
 5. `/retro <slug>`  Turn observations into learnings and decisions. Gate: you approve
 
 Anytime: `/learn <rule>`, monthly: `/tidy`.

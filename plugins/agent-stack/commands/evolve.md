@@ -22,6 +22,7 @@ For each agent, find patterns across at least 2 features:
 - implementer: review rounds, escalations, recurring [LEARNING] findings, surprises the docs should have prevented.
 - reviewer: issues it missed that surfaced later (rework, user corrections, failing tests after approval).
 - orchestrator: parallel tasks that collided, unnecessary escalations.
+- tech-writer: user docs the human corrected or rewrote, docs that described unbuilt behaviour, user-visible features shipped without docs.
 Ask: is this a knowledge gap (fix in knowledge/) or a behavior gap (fix in the agent)? Only behavior gaps go here.
 
 Step 3: Propose
