@@ -12,3 +12,4 @@ One line per change to an agent or command. Every change has an AGT entry and a 
 | AGT-0007 | implementer | Every behaviour or coverage claim carries evidence or is marked unverified (1.1.3) | trial (extended) | review findings on unbacked claims per feature | 11 in 5 (≈1.2 over 9) | ~1.5 per feature |
 | AGT-0008 | architect | Read the knowledge of repositories the plan builds on (queued after AGT-0002, before AGT-0004) | proposed | relearned related-repo lessons per feature | 3 of 3 features, ≥2 each | |
 | AGT-0009 | orchestrator | /build: own test instance per parallel task or serial; cap and clean up containers; distinct scratch folders; commit named paths only (1.1.5) | trial | parallel-interference log entries per feature | 2.0 (8 in 4) | |
+| AGT-0010 | implementer | Show each guard test can fail by breaking the guarded code once; report the red run (1.1.6) | trial | tests found that cannot fail, per feature | ~3.25 (13 in 4) | |
