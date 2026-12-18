@@ -14,6 +14,9 @@ Loop until all tasks are done:
 If every remaining task waits on a step only the owner can do (publishing, registrations, settings in external services), leave the loop. Write a "Waiting for owner" list in metrics.md under Outcome: each owner step, the task that verifies it afterwards, and the command to resume (`/build $ARGUMENTS`). Show the user the same list, then continue with the closing steps below and report the acceptance criteria that depend on those steps as partially met.
 1. Select all tasks with status `todo` whose dependencies are `done`.
 2. Delegate each selected task to the `implementer` subagent (slug + task ID). Tasks with no overlapping owned files may run in parallel.
+   Parallel tasks must not share a database, shop or other test instance: give each its own (for example a separate test database per task ID) and name it in the brief, or run those tasks one after another. Before starting containers, check the free memory and disk of the container host; start no more than it holds, and remove a task's containers once the task is committed.
+   Give every implementer and reviewer its own scratch folder (`impl-<task>`, `review-<task>`); never rely on letter case to tell folders apart.
+   While any implementer works in the tree, commit only named paths (`git commit -- <paths>`), never the whole index.
 3. When an implementer returns, delegate the same task to the `reviewer` subagent.
 4. If the reviewer returns CHANGES_REQUESTED, pass the findings back to the implementer. After 2 failed rounds, stop and escalate to the user.
    Log every [LEARNING] finding, every second review round, and every implementer surprise in learnings-log.md.
