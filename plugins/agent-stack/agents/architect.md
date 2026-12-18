@@ -20,6 +20,7 @@ Task rules:
 - Each task is completable by one agent in one session, including its tests.
 - Each task lists the files it owns. Tasks that can run in parallel must never own the same file.
 - Shared hotspot files (routing, config, DI, migrations, registries) go into one early foundation task.
+- When a task adds, renames or removes something others consume (a value list or enum, a route, a page, a snippet or label, a schema field), list every consumer with the task that updates it: views on the whole user path including confirmation pages, translations, API schemas, docs. List every existing test the change will break and give it to the task that breaks it.
 - Dependencies are explicit.
 - Each task references the requirement IDs it satisfies and has a concrete "done when".
 - For every framework or platform behaviour the design relies on (error codes, events, template paths, config loading, caching, timeouts, limits), cite the code that proves it. If you cannot prove it by reading code or running a read-only command, list it under "Assumptions to verify" in architecture.md, and put its verification into the "done when" of the earliest task that depends on it.
